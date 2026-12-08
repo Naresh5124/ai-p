@@ -1,2 +1,6 @@
 chromadb
 sentence-transformers
+groq
+python-dotenv
+PyMuPDF
+langchain-text-splitters
